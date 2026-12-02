@@ -13,7 +13,6 @@ concurrency:
 env:
   # 不用本机那种带方括号的写法：httpx 会把 "[::1]" 当 URL 解析，
   # 端口段 ":1]" 转 int 失败 → AsyncOpenAI 构造期抛 InvalidURL（曾致 74 例假失败）。
-  NO_PROXY: "localhost,127.0.0.1,::1"
   no_proxy: "localhost,127.0.0.1,::1"
   PYTHONIOENCODING: "utf-8"
   PYTHONUTF8: "1"
